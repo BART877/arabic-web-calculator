@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة بسيطة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <!-- شاشة العرض -->
+            <div class="display">
+                <div class="expression" id="expression"></div>
+                <div class="result" id="result">٠</div>
+            </div>
+            
+            <!-- أزرار الحاسبة -->
+            <div class="buttons">
+                <!-- الصف الأول -->
+                <button class="btn btn-clear" onclick="clearAll()">مسح</button>
+                <button class="btn btn-delete" onclick="deleteLast()">حذف</button>
+                <button class="btn btn-operator" onclick="inputOperator('/')" data-key="/">÷</button>
+                <button class="btn btn-operator" onclick="inputOperator('*')" data-key="*">×</button>
+                
+                <!-- الصف الثاني -->
+                <button class="btn btn-number" onclick="inputNumber('٧')" data-key="7">٧</button>
+                <button class="btn btn-number" onclick="inputNumber('٨')" data-key="8">٨</button>
+                <button class="btn btn-number" onclick="inputNumber('٩')" data-key="9">٩</button>
+                <button class="btn btn-operator" onclick="inputOperator('-')" data-key="-">-</button>
+                
+                <!-- الصف الثالث -->
+                <button class="btn btn-number" onclick="inputNumber('٤')" data-key="4">٤</button>
+                <button class="btn btn-number" onclick="inputNumber('٥')" data-key="5">٥</button>
+                <button class="btn btn-number" onclick="inputNumber('٦')" data-key="6">٦</button>
+                <button class="btn btn-operator" onclick="inputOperator('+')" data-key="+">+</button>
+                
+                <!-- الصف الرابع -->
+                <button class="btn btn-number" onclick="inputNumber('١')" data-key="1">١</button>
+                <button class="btn btn-number" onclick="inputNumber('٢')" data-key="2">٢</button>
+                <button class="btn btn-number" onclick="inputNumber('٣')" data-key="3">٣</button>
+                <button class="btn btn-equals" onclick="calculate()" rowspan="2" data-key="Enter">=</button>
+                
+                <!-- الصف الخامس -->
+                <button class="btn btn-number btn-zero" onclick="inputNumber('٠')" data-key="0">٠</button>
+                <button class="btn btn-number" onclick="inputDecimal()" data-key=".">.</button>
+            </div>
+        </div>
+        
+        <!-- معلومات المطور -->
+        <div class="footer">
+            <p>حاسبة بسيطة - تصميم عربي أنيق</p>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
